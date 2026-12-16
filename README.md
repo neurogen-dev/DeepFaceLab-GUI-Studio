@@ -1,8 +1,8 @@
-# DeepAscension Classic GUI
+# DeepFaceLab GUI Studio
 
 Графический интерфейс для **DeepAscension 1.0.1 под Windows** от Neurogen. Работает с классическим тренером DeepFaceLab на TensorFlow. Существующие модели остаются в привычном формате.
 
-**[Скачать Classic GUI](https://github.com/neurogen-dev/DeepAscension-Classic/releases/latest)** · **[Portable с Classic и Torch на Boosty](https://boosty.to/neurogen)**
+**[Скачать DeepFaceLab GUI Studio](https://github.com/neurogen-dev/DeepFaceLab-GUI-Studio/releases/latest)** · **[Portable с Classic и Torch на Boosty](https://boosty.to/neurogen)**
 
 ## Установка поверх DeepAscension 1.0.1
 
