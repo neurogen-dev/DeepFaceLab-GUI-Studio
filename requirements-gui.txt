@@ -1,0 +1,4 @@
+# Classic desktop only. CPython 3.7 x64 on Windows.
+PyQt5==5.15.9
+PyQt5-Qt5==5.15.2
+PyQt5-sip==12.11.1

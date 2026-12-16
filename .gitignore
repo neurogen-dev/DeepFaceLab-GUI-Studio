@@ -1,0 +1,16 @@
+# The public repository only owns the Classic desktop inside _internal.
+.venv*/
+__pycache__/
+*.py[cod]
+/workspace/
+/_internal/*
+!/_internal/DeepFaceLab/
+/_internal/DeepFaceLab/*
+!/_internal/DeepFaceLab/classic_gui/
+*.dfm
+*.npy
+*.dat
+*.onnx
+*.pt
+*.mp4
+*.zip

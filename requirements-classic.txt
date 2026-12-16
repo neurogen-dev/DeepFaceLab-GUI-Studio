@@ -1,0 +1,26 @@
+# Optional independent Windows environment for the external Classic engine.
+# Direct dependencies, not a byte-for-byte lock of the vendor distribution.
+-r requirements-gui.txt
+tensorflow==2.10.0
+numpy==1.21.6
+scipy==1.7.3
+numexpr==2.8.6
+h5py==3.7.0
+opencv-python==4.5.5.64
+scikit-image==0.19.3
+Pillow==9.5.0
+ffmpeg-python==0.1.17
+PyYAML==6.0.1
+jsonschema==4.17.3
+tqdm==4.66.2
+colorama==0.4.6
+tf2onnx==1.13.0
+onnx==1.12.0
+flatbuffers==2.0.7
+protobuf==3.19.6
+tensorboardX==2.5.1
+crc32c==2.3
+Flask==2.2.5
+Werkzeug==2.2.3
+Flask-SocketIO==5.3.6
+pywin32==306
